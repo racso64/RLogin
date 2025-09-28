@@ -1,0 +1,31 @@
+Advance Login Form in ASP.NET
+-----------------------------
+
+Tecnology use:
+1)	.Netframework 4
+
+2)	ASP.NET with C#.NET
+
+3) 	Microsoft SQL Server 2008 R2
+
+
+
+In this application you have to learn
+
+1) 	Login
+2)	Remember Password
+3)	User Registration with photo
+4) 	Show user info
+5) 	Change User Info
+6)	Change Password
+7) 	Validation Controls
+
+
+
+Login Information:
+
+UserName:	Master
+Password:	Master123
+
+UserName:	Indian
+Password:	Indian123
